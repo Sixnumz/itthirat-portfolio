@@ -11,18 +11,21 @@ import "./globals.css";
 import "./effects.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://itthirat-portfolio.vercel.app"),
   title: "Itthirat Dev — Frontend Developer",
   description: "พอร์ตโฟลิโอของ Itthirat Dev ผู้พัฒนาเว็บไซต์สาย Frontend",
   openGraph: {
     title: "Itthirat Dev — Frontend Developer",
     description: "Website Frontend Developer ที่สร้างเว็บสวยและลื่นไหล",
-    images: ["/og.png"],
+    images: [
+      { url: "/og-itthirat.gif", width: 512, height: 288, type: "image/gif" },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Itthirat Dev — Frontend Developer",
     description: "Website Frontend Developer ที่สร้างเว็บสวยและลื่นไหล",
-    images: ["/og.png"],
+    images: ["/og-itthirat.gif"],
   },
   icons: {
     icon: "/favicon.svg",

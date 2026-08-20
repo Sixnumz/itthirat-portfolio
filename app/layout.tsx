@@ -1,29 +1,27 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import "@fontsource/kanit/400.css";
+import "@fontsource/kanit/500.css";
+import "@fontsource/kanit/600.css";
+import "@fontsource/kanit/700.css";
+import "@fontsource/anuphan/400.css";
+import "@fontsource/anuphan/500.css";
+import "@fontsource/anuphan/600.css";
+import "@fontsource/anuphan/700.css";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import "./effects.css";
 
 export const metadata: Metadata = {
-  title: "Nattakit — IT Portfolio",
-  description: "Thoughtful digital systems by Nattakit, an IT specialist and creative builder.",
+  title: "Itthirat Dev — Frontend Developer",
+  description: "พอร์ตโฟลิโอของ Itthirat Dev ผู้พัฒนาเว็บไซต์สาย Frontend",
   openGraph: {
-    title: "Nattakit — IT Portfolio",
-    description: "IT specialist. Creative builder.",
+    title: "Itthirat Dev — Frontend Developer",
+    description: "Website Frontend Developer ที่สร้างเว็บสวยและลื่นไหล",
     images: ["/og.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nattakit — IT Portfolio",
-    description: "IT specialist. Creative builder.",
+    title: "Itthirat Dev — Frontend Developer",
+    description: "Website Frontend Developer ที่สร้างเว็บสวยและลื่นไหล",
     images: ["/og.png"],
   },
   icons: {
@@ -38,12 +36,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="th">
+      <body>{children}</body>
     </html>
   );
 }
